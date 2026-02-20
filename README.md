@@ -47,6 +47,12 @@ This project demonstrates advanced frontend development concepts including UI de
 - LocalStorage API
 
 ---
+Calculator_project/
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
 
 ---
 
@@ -60,6 +66,7 @@ OR
 ### 🌐 Live Demo (After GitHub Pages Setup)
 
 ---
+https://poluraju2004.github.io/Calculator_project/
 
 ## 💡 What I Learned
 
