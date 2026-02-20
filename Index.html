@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ultimate Scientific Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<div class="calculator">
+    <input type="text" id="display">
+    <div id="preview"></div>
+
+    <div class="mode-toggle">
+        <button onclick="toggleMode()">Mode: <span id="mode">DEG</span></button>
+    </div>
+
+    <div class="buttons">
+
+        <!-- Memory -->
+        <button onclick="memoryAdd()">M+</button>
+        <button onclick="memorySubtract()">M-</button>
+        <button onclick="memoryRecall()">MR</button>
+        <button onclick="memoryClear()">MC</button>
+
+        <!-- Scientific -->
+        <button onclick="appendFunction('sin')">sin</button>
+        <button onclick="appendFunction('cos')">cos</button>
+        <button onclick="appendFunction('tan')">tan</button>
+        <button onclick="appendFunction('sqrt')">√</button>
+
+        <button onclick="appendFunction('log')">log</button>
+        <button onclick="appendValue('^')">xʸ</button>
+        <button onclick="appendValue('%')">%</button>
+        <button onclick="appendValue('!')">!</button>
+
+        <!-- Standard -->
+        <button onclick="clearDisplay()">C</button>
+        <button onclick="deleteAtCursor()">⌫</button>
+        <button onclick="appendValue('(')">(</button>
+        <button onclick="appendValue(')')">)</button>
+
+        <button onclick="appendValue('7')">7</button>
+        <button onclick="appendValue('8')">8</button>
+        <button onclick="appendValue('9')">9</button>
+        <button onclick="appendValue('/')">÷</button>
+
+        <button onclick="appendValue('4')">4</button>
+        <button onclick="appendValue('5')">5</button>
+        <button onclick="appendValue('6')">6</button>
+        <button onclick="appendValue('*')">×</button>
+
+        <button onclick="appendValue('1')">1</button>
+        <button onclick="appendValue('2')">2</button>
+        <button onclick="appendValue('3')">3</button>
+        <button onclick="appendValue('-')">−</button>
+
+        <button onclick="appendValue('0')">0</button>
+        <button onclick="appendValue('.')">.</button>
+        <button onclick="calculate()" class="equals">=</button>
+        <button onclick="appendValue('+')">+</button>
+    </div>
+</div>
+
+<div class="history">
+    <h3>History</h3>
+    <ul id="historyList"></ul>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
